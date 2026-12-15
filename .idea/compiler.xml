@@ -9,11 +9,7 @@
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
-        <module name="servlet (1)" />
-        <module name="ear (1)" />
-        <module name="primary-source (1)" />
-        <module name="logging (1)" />
-        <module name="ejbs (1)" />
+        <module name="MVNSample" />
       </profile>
     </annotationProcessing>
     <bytecodeTargetLevel>

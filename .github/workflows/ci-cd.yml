@@ -24,7 +24,7 @@ jobs:
 
       - name: Build with Maven
         run: mvn clean test
-        working-directory: test
+        working-directory: MVNSample
 
   deploy:
     needs: build
