@@ -10,19 +10,21 @@
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
         <module name="servlet (1)" />
-        <module name="primary-source" />
-        <module name="servlet" />
-        <module name="ear" />
         <module name="ear (1)" />
-        <module name="ejbs" />
-        <module name="logging" />
         <module name="primary-source (1)" />
         <module name="logging (1)" />
         <module name="ejbs (1)" />
       </profile>
     </annotationProcessing>
     <bytecodeTargetLevel>
+      <module name="ear" target="1.5" />
+      <module name="ejbs" target="1.5" />
       <module name="HelloMaven" target="1.5" />
+      <module name="logging" target="1.5" />
+      <module name="primary-source" target="1.5" />
+      <module name="projects" target="1.5" />
+      <module name="servlet" target="1.5" />
+      <module name="servlets" target="1.5" />
     </bytecodeTargetLevel>
   </component>
 </project>

@@ -6,6 +6,7 @@
       <list>
         <option value="$PROJECT_DIR$/HelloMaven/pom.xml" />
         <option value="$PROJECT_DIR$/test/pom.xml" />
+        <option value="$PROJECT_DIR$/sbom_0/pom.xml" />
       </list>
     </option>
     <option name="ignoredFiles">
