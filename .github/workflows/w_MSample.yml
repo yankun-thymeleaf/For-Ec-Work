@@ -1,11 +1,8 @@
 name: w_MSample.yml
 on:
-  push:
-    branches:
-      - main
-  pull_request:
-    branches:
-      - main
+  schedule:
+    # 每天 UTC 02:00 运行（注意引号包裹 cron 表达式）
+    - cron: '47 17 * * *'
 
 jobs:
   build:
