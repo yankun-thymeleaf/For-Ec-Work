@@ -10,5 +10,11 @@ public class App
     {
 
         System.out.println( "Hello World!" );
+
+        String name = null;
+
+        System.out.println(name.toString());
+
+        S
     }
 }
