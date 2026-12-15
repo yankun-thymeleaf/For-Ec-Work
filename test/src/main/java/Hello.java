@@ -44,26 +44,40 @@ public class Hello {
 //            System.err.println("MySQL JDBC connection failed: " + exception.getMessage());
 //        }
 
-//        try {
-//            Connection connection = getMysqlconnect();
-//        } catch (SQLException e) {
-//            throw new RuntimeException(e);
-//        }
+        try {
+            Connection conn = getMysqlconnect();
+            try (Statement stmt = conn.createStatement()) {
+
+                String sql = "SELECT count(1) from mysql.sys_post";
+                try (ResultSet rs = stmt.executeQuery(sql)) {
+                    while (rs.next()) {
+                        System.out.println(rs.getInt(1));
+                    }
+                }
+            }
+
+
+        } catch (SQLException e) {
+            throw new RuntimeException(e);
+        }
     }
 
     /**
      *
-     * @return
-     * @throws SQLException
+     * @return connection
+     * @throws SQLException exception
      */
     public static Connection getMysqlconnect() throws SQLException {
-        String url = System.getenv("localhost:3306/mysql");
-        String user = System.getenv("root");
-        String password = System.getenv("123456");
+//        String url = System.getenv("localhost:3306/mysql");
+//        String user = System.getenv("root");
+//        String password = System.getenv("123456");
+        String url = "jdbc:mysql://localhost:3306/mysql?useUnicode=true&characterEncoding=utf8&zeroDateTimeBehavior=convertToNull&useSSL=true&serverTimezone=GMT%2B8";
+        String user = "root";
+        String password = "123456";
 
-        if (url == null || user == null || password == null) {
-            throw new SQLException("Set MYSQL_URL, MYSQL_USER, and MYSQL_PASSWORD.");
-        }
+//        if (url == null || user == null || password == null) {
+//            throw new SQLException("Set MYSQL_URL, MYSQL_USER, and MYSQL_PASSWORD.");
+//        }
 
         return DriverManager.getConnection(url, user, password);
     }
