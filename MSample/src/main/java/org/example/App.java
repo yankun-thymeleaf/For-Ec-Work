@@ -11,10 +11,17 @@ public class App
 
         System.out.println( "Hello World!" );
 
-        String name = null;
+        String name = getName();
+        System.out.println(name);
 
-        System.out.println(name.toString());
+        if(name != null && !name.isEmpty()) {
+            System.out.println(name.length());
+        } else {
+            System.out.println("Name is empty");
+        }
+    }
 
-        //S;
+    public static String getName() {
+        return "Hello World!";
     }
 }
