@@ -19,7 +19,7 @@ public class AppTest
     {
         super( testName );
     }
-
+    App app = new App();
     /**
      * @return the suite of tests being tested
      */
@@ -31,8 +31,13 @@ public class AppTest
     /**
      * Rigourous Test :-)
      */
-    public void testApp()
+    //public void testApp()
     {
         assertTrue( true );
+    }
+
+    public void testName(){
+
+        assertEquals(app.getName("name"), "name");
     }
 }
