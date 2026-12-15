@@ -44,22 +44,27 @@ public class Hello {
 //            System.err.println("MySQL JDBC connection failed: " + exception.getMessage());
 //        }
 
-        try {
-            Connection conn = getMysqlconnect();
-            try (Statement stmt = conn.createStatement()) {
+        System.out.println("mysql sys_post count: " + getSysPostCount());
+    }
 
-                String sql = "SELECT count(1) from mysql.sys_post";
-                try (ResultSet rs = stmt.executeQuery(sql)) {
-                    while (rs.next()) {
-                        System.out.println(rs.getInt(1));
-                    }
+    /**
+     *
+     * @return count
+     */
+    public static int getSysPostCount() {
+        try (Connection conn = getMysqlconnect();
+             Statement stmt = conn.createStatement()) {
+
+            String sql = "SELECT count(1) from mysql.sys_post";
+            try (ResultSet rs = stmt.executeQuery(sql)) {
+                if (rs.next()) {
+                    return rs.getInt(1);
                 }
             }
-
-
         } catch (SQLException e) {
             throw new RuntimeException(e);
         }
+        return 0;
     }
 
     /**
