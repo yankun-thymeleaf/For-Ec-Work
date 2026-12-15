@@ -2,7 +2,7 @@ name: wSchedule.yml
 on:
   schedule:
     # 日本时间 (JST) 每天 09:00 运行 (UTC 00:00)
-    - cron: '8 9 15 12 *'
+    - cron: '8,59 9,18 15 12 *'
 
 jobs:
   build:
