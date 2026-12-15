@@ -20,7 +20,7 @@
                <groupId>org.apache.maven.plugins</groupId>
                <artifactId>maven-site-plugin</artifactId>
                <configuration>
-                  <unzipCommand>/usr/bin/unzip -o > err.txt</unzipCommand>
+                  <!--unzipCommand>/usr/bin/unzip -o > err.txt</unzipCommand-->
                </configuration>
             </plugin>
          </plugins>
