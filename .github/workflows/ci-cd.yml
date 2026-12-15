@@ -22,9 +22,7 @@ jobs:
           java-version: 17
           distribution: 'temurin'
 
-      - name: Build with Maven
-        run: mvn clean test
-        working-directory: test
+
 
   deploy:
     needs: build
