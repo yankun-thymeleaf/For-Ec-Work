@@ -26,8 +26,6 @@ jobs:
         run: mvn clean test
         working-directory: test
 
-
-
   deploy:
     needs: build
     runs-on: ubuntu-latest
