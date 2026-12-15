@@ -26,6 +26,8 @@ jobs:
         run: mvn clean install
         working-directory: test
 
+      - name: run tests
+        run: mvn clean test
 
 
   deploy:
