@@ -11,6 +11,7 @@
         <outputRelativeToContentRoot value="true" />
         <module name="test" />
         <module name="MVNSample" />
+        <module name="MSample" />
       </profile>
     </annotationProcessing>
     <bytecodeTargetLevel>
