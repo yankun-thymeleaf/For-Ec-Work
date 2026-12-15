@@ -3,11 +3,10 @@ name: Java CI/CD
 on:
   push:
     branches:
-      - main
       - sbom0
   pull_request:
     branches:
-      - main
+      - sbom0
 
 jobs:
   build:
