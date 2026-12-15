@@ -1,12 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="CompilerConfiguration">
+    <excludeFromCompile>
+      <directory url="file://$PROJECT_DIR$/test/src/main/resources/archetype-resources" includeSubdirectories="true" />
+    </excludeFromCompile>
     <annotationProcessing>
       <profile name="Maven default annotation processors profile" enabled="true">
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
+        <module name="servlet (1)" />
+        <module name="primary-source" />
+        <module name="servlet" />
+        <module name="ear" />
+        <module name="ear (1)" />
+        <module name="ejbs" />
+        <module name="logging" />
+        <module name="primary-source (1)" />
+        <module name="logging (1)" />
+        <module name="ejbs (1)" />
       </profile>
     </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="HelloMaven" target="1.5" />
+    </bytecodeTargetLevel>
   </component>
 </project>
