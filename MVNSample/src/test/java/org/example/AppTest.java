@@ -36,6 +36,10 @@ public class AppTest
         assertTrue( true );
     }
 
+    /**
+     * GO
+     *
+     */
     public void testName(){
 
         assertEquals(app.getName("name"), "name");
