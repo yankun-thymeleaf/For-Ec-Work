@@ -2,7 +2,7 @@ name: w_MSample.yml
 on:
   schedule:
     # 每天 UTC 02:00 运行（注意引号包裹 cron 表达式）
-    - cron: '52 8 * * *'
+    - cron: '55 8 * * *'
 
 jobs:
   build:
