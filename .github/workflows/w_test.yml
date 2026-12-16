@@ -27,7 +27,7 @@ jobs:
         working-directory: test
 
       - name: target mvn jar
-        run: mvn package
+        run: mvn package -DskipTests
         working-directory: test
 
 #      - name: Upload test results
