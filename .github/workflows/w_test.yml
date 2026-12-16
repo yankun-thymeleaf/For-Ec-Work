@@ -30,12 +30,7 @@ jobs:
         run: mvn package -DskipTests
         working-directory: test
 
-#      - name: Upload test results
-#        uses: actions/upload-artifact@v4
-#       # if : always()
-#        with:
-#          name: test-results
-#          path: test/target/surefire-reports/*.xml
+
 
   deploy:
     needs: build
@@ -47,3 +42,18 @@ jobs:
         run: echo "Deploying application..."
         # 添加具体的部署脚本
 
+  run-tests:
+    needs: build
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Run tests
+        run: echo "Running additional tests..."
+        # 添加具体的测试脚本
+
+      - name: Upload test results
+        uses: actions/upload-artifact@v4
+        # if : always()
+        with:
+          name: test-results
+          path: test/target/surefire-reports/*.xml
